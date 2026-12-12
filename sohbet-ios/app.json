@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Sohbet Uygulamam",
+    "slug": "sohbet-ios",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sohbet.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Sesli mesaj kaydetmek için mikrofona erişim gerekir.",
+        "NSPhotoLibraryUsageDescription": "Sohbette fotoğraf ve dosya göndermek için galeriye erişim gerekir.",
+        "NSCameraUsageDescription": "Sohbette fotoğraf çekip göndermek için kameraya erişim gerekir.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.sohbet.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FF2A2A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
